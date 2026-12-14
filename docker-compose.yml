@@ -3,7 +3,7 @@ services:
     build: .
     command: sh -c "python manage.py migrate && python manage.py runserver 0.0.0.0:8000"
     volumes:
-      - .:/app
+      - .:/Users/valen/OneDrive/Desktop/EVA_Vale_Perez
     expose:
       - "8000"
     environment:
